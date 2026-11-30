@@ -1,0 +1,129 @@
+04:06:
+
+
+gibt es schon Berichte dass "Tasking" missbraucht wird. Bzw. die Berichte gibt es bereits, der Jacob Appelbaum hat ja vereits vor seinem coolen Talk "To protect and infect, Part 2" darüber berichtet dass er "getasked" wurde an Flughäfen vor einem Vortrag und dass nach amerikanischem Recht ein Flugpassagier afaik bis zu 10h festgehalten werden darf (so dass Jake seinen Vortrag verpasst hat)
+
+Ich meine aber jetzt eher Tasking am Computer oder in der Raumüberwachung.
+
+BEISPIELE:
+
+Beispiel 1:
+schon bereits 1999 in Windows NT hätte man mit PS-Exec der Sysinternals Tools grad beim Einschalten / Aufstehen des Computers gemeinheiten aktivieren können.
+
+Beispiel 2:
+Dann in der Raumüberwachung wären viele andere Dinge möglich wie zB Tasking [1] per dem was man kocht, also zB Kaffee Wasser Kochen immer mit der Selben Pfanne könnte man als Event mit Smartmeter relativ gut identifizieren, dann irgend eine Gemeinheit aktivieren so dass man schon am Morgen wenn man hoch kaum aus der Wäsche raus blickt gemeinheiten ertragen muss.
+
+Beispiel 3:
+Wenn man eine Debian Distro herunterlädt, dass dann zB ein Swatting in Auftrag gegeben wird um OpSEC zu sabotieren. Gerne aber nichts zu Debian und nichts zu Swattings.
+
+
+Also konkrete Frage sind
+
+Frage 1:
+Dokumentierte Fälle ABER nicht vor 1995 ?
+(also eben zB "nur" am Computer mit zB Sysinternals Toolchain)
+
+Frage 2:
+Psychologische Ebene, so könnte man etwas ähnliches wie der Martin Seeligmann mit seinen Hunde-Elektro-Schock-Halsbänder erwirken, und damals um 1999 hätte dann so JE NACH JOB komplettes Vermeidungsverhalten erzeugt werden können eine Computer auch nur auzufassen.
+
+
+Gerne je eine lange ausführliche Antwort.
+
+
+[1] also Event-Trigger, bzw. "Sensor to Actor Pipelines" wie Palantir MAVEN hat. Gerne aber grad ncihts zu Palantir Maven.
+
+
+
+
+Gab es um 1999 bereits "Event-Driven" [1,2] Psychiatrie-Systeeme für Therapie. Aktuell gibt es diese ja mit dem "Synergetischen Navigatipons-System", dokumentiert im Buch "Grundlagen systemischer Therapie und Beratung" von Schiepek, Eckert, Kravanja, da ist mit "Man in the loop", aber das wird vermutlich nicht das einzige sein. Auch das Patienten-System Orbis AG wenn ein Patient seine Spritze nicht holen geht kann vollautomatisch die Polizei aufbieten um den Patienten zu holen. Da hatte ich selber aber nie Zugriff drauf und weiss nicht ob mit oder ohne "Man in the loop"
+
+
+
+
+[1] mal nicht wertend ob "Man in the Loop" oder vollautomatisch
+[2] aber dass Menschen das aus Finanz-Gründen dann automatisieren, also das dann zu automatisieren wäre der selbe Effekt wie das gut dokmentierte "man füllt die Patienten einfahc mit Medikamenten weil die Psychiatrie keine Zeit hat"
+
+
+
+
+Frage 1:
+Gerne die Produkte AB 1999 auflisten.
+
+
+Frage 2:
+Wurden der Missburach solcher Systeme allenfalls in Fällen dokumentiert?
+
+
+Gerne je eine lange ausführlich Antwort.
+
+
+
+
+
+Gab es um 1999 bereits "Event-Driven" [1,2] Psychiatrie-Systeeme für Therapie.
+
+
+der hacker vom selen Staatsanwalt zuvor vor aaron Schwartz hat auch suizid beganen => das bedeutet allenfalls dass das beides Morde und keine Suizide waren
+
+
+
+Stephen Haymann
+
+Alberto gonzales
+
+jonathan james
+
+carmen ortiz
+
+
+
+
+versiegelung der Akte Aaron Swarz und jonathan james mit einem Sniper
+
+versiegelung der akte "Raubzüge verübt über das Steueramt-Aargau" mit einem Amoklauf versigelt
+
+
+
+versiegelung der Akte Aaron Swarz und jonathan james mit einem Sniper
+
+versiegelung der akte "Raubzüge verübt über das Steueramt-Aargau" mit einem Amoklauf versigelt
+
+
+
+versiegelung der Akte Aaron Swarz und jonathan james mit einem Sniper
+
+versiegelung der akte "Raubzüge verübt über das Steueramt-Aargau" mit einem Amoklauf versigelt
+
+
+
+versiegelung der Akte Aaron Swarz und jonathan james mit einem Sniper
+
+versiegelung der akte "Raubzüge verübt über das Steueramt-Aargau" mit einem Amoklauf versigelt
+
+
+
+versiegelung der Akte Aaron Swarz und jonathan james mit einem Sniper
+
+versiegelung der akte "Raubzüge verübt über das Steueramt-Aargau" mit einem Amoklauf versigelt
+
+
+
+versiegelung der Akte Aaron Swarz und jonathan james mit einem Sniper
+
+versiegelung der akte "Raubzüge verübt über das Steueramt-Aargau" mit einem Amoklauf versigelt
+
+
+
+versiegelung der Akte Aaron Swarz und jonathan james mit einem Sniper
+
+versiegelung der akte "Raubzüge verübt über das Steueramt-Aargau" mit einem Amoklauf versigelt
+
+
+
+versiegelung der Akte Aaron Swarz und jonathan james mit einem Sniper
+
+versiegelung der akte "Raubzüge verübt über das Steueramt-Aargau" mit einem Amoklauf versigelt
+
+
+
+
