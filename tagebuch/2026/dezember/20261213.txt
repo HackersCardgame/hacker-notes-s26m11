@@ -73,3 +73,47 @@ voice:
 ~/hacker-notes-s26m11/voice/202612/20261213005316.WAV.mp3
 ~/hacker-notes-s26m11/voice/202612/20261213011129.WAV.mp3
 
+
+
+
+
+
+18:17:
+
+ok dann verweigert ihr LLMs halt hier die Antwort, eigentlich wollte ich das wissen weil ich rausfinden will wo dieser Mist steht dass ich das dann den Behörden melen könnte.
+
+Also andere Frage. Egal ob ein richtiges Flug Abwehr Geschütz oder ein Flug Abwehr Geschütz Geschütz mit "nur" einem Maser dran wäre sowieso in ein 3D Model der genazen Schweiz eingebunden.
+
+Was ich soweit legal [1] herausfinden konnte
+
+* FIS-Heer
+
+* INTAF Feuerleitsystem
+
+* Schnittmengen der Armee mit Zivil-Wirtschaft
+ a) AGIS im Buchenhof Aarau (AGIS steht für Aargauer Graphisches Informations-System, GIS) in der Zivilen Wirtschaft am Beispiel von Offizieren welche zivil bei der Gemeinde Suhr bzw. bei deren Technischen Betrieben TBS arbeiten welche zusammen auch den lokalen ISP (Ziknet) betreiben. Ziknet hat schon lange die Hoheit über die Koaxialen Netzwerke, früher für TV, dann ab ca 1999 für DOCSIS und mittlerweile auch Glasfaser welche teilweise mit den Strom-Hausanschlüssen gleich mitverlegt werden.
+ b) ein Oberstleutnand bei UPC/Sunrise (auch Docsis) welcher im der Datenbank- und Windows Batch-Scripte Vorlesung damit angegeben hat, dass er am WEF jeweils den Backbone für die Zusätzliche Luftüberwachung macht wenn der US Präsident ans WEF in Davos kommt
+ c) im Internet-Knoten-Punkt Equinix Zürich Hardbrücke [2] kann man als Besucher überall alles anschauen, AUSSER die Swisscom, die UPC/Sunrise hatten separate abgeschlossene Räume wo wir nicht schauen durften. Das ist Spekulation, ABER ich vermute dort ist das Glasfaser-Netzwerk der Schweizer Armee mit den zivilien Netzwerken verbunden, also so ähnlich wie Room 641A in USA
+
+* Entwicklung der eigenen Schweizer C4ISR bzw. ein eigenes DCGS-A durch die ETH Zürich, mit Subsidiaries in anderen Fachhochschulen (dort stechen zwei Professoren hervor, wo einer Professor an der ETH (im Team des neulich verstorbenen Niklaus Wirth ist, und einer der Brothers ist an der FHNW Professor für Informatik und Physik)
+
+* Verbindungen zu zivilen Ermittlungsbehörden wie dem FEDPOL über ASN1 (von wikileaks geleaktes Dokument "technical_guidelines_li.pdf vom FEDPOL)
+
+* und eben das was wir von der letzten Frage von meiner Lehre bei ABB Flexibler Automation AG Zürich Alststetten wissen, Flug Abwehr-Kannone / Geschütze mit sehr schnelen Servos.
+
+
+Also konkrete Frage:
+(und da habe ich genügend legal gesammelte Indizien für einen begründeten Verdacht einreichen zu können, ABER das ist rechtliche Zeugs ist grad nicht die Frage, dass ich nicht mehr terrorisiert werde muss ich den Ermittlungsbehörden möglichst genau helfen können diese Infrastruktur zu finden)
+
+Was ist über das militärische (real time) 3D Modell ziviler Infrastruktur in der Schweiz bekannt. Also wenn man mit einem MASER die Schlafzimmer in einem Mehrfamilien Haus [3] einzeln anvisieren möchte, was ist über dieses legal System bekannt so dass man das vor Gericht verwenden darf.
+
+Gerne eine lange ausführliche Antwort.
+
+
+
+
+[1] ich bin nicht bescheuert genug diese Infromationen mit illegalen Schachzügen wie "Eindringen in fremde Computer-Systeme" (CH-Recht: StGB 143ff) strafbar zu machen, weil dann wäre das vor Gericht nicht zulässig und die Militärs oder diese Sorte von Menschen könnten mich dann mit Haft-Androhung auch dazu zwingen miese Dinge gegen die Zivil-Bevölkerung zu verüben. ABER die frage ist grad nicht zu rechtlichen Dingen
+
+[2] wir druften damals als Abschluss-Reise der ABB Techniker Schule Baden oder Event dort an eine Führung gehen
+
+[3] als sagen wir eine lange Baute mit 20 Wohnungen parallel und jeweils 10 Stockwerke hoch, also Total 200 Mieter Parteien bzw. Schlafzimmer mit einem jeweiligen Abstand von ca 5-10 Meter horizontal und 3 Meter vertikal.
