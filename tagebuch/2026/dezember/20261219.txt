@@ -1,0 +1,49 @@
+
+04:45:
+
+scans:
+
+~/hacker-notes-s26m11/scans/62/6200-6204.pdf
+
+
+
+04:47:
+
+Ihr terrorisiert mich mit Equipment welches eigentlich für gegen Terroristen ist, lässt mich nicht schlafen ...
+
+... ALSO verPETZE ich Euch halt noch ein bisschen.
+
+
+Frage an LLMs:
+
+Ich würde gerne alles wissen zu Real-Time-Geheimhaltung.
+
+Ich möchte aber dieses mal nicht wiedere das überzeichnete Beispiel mit ...
+
+"wenn jemand die Abschuss-Codes von Atom-Waffen im Internet veröffentlicht muss das logischerweise sofort wieder gelöscht werden"
+
+... verwenden, SONDERN ...
+
+{
+
+  p1: der CIA hat substantielle Finanz-Zuwendungen zu Neurologie Forschung geleistet
+
+  p2: Menschen wollen überlegen sein, somit wäre der TOP SECRET Output dieser Forschungen dass mit einem "Überlegenheits-Gefühl-as-a-Service" die meisten Menschen egal ob mit oder ohne Substanz-Missbrauch manipuliert werden können.
+
+}
+
+... also unter der HYPOTHETISCHEN Prämisse, dass diese HYPOTHETISCHER Output korrekt ist, würde das eigentlich das ganze Konzept zerstören, wenn Menschen das wissen würden sie dem CIA nicht mehr auf den Leim gehen.
+
+Das ist aber nur das Beispiel welches ich nehmen möchte um nicht wieder das überzeichnete Beispiel mit den Atom-Waffen bemühen zu müssen.
+
+Die KONKRETE Frage ist, welche Organisationen könnten so eine Real-Time-Geheimhaltungs-Unfrastruktur EINIGERMASSEN betreiben.
+
+Also zB. für die Grösse der Schweiz wäre zu erwarten dass mit dem BÜPF und dem nachfolgenden TEILWEISE Aufbrechen der DnsSEC mit dem Glücks-Spiele-Gesetz allenfalls die Bundesbehörden in der Lage wären solch ein Real-Time-Geheimhaltungs-System zu betreiben.
+
+Da gerne berücksichtigen dass NIE ein Akteur alle Daten in realtime auswerten kann, ABER dass vermutlich in Geheimdienst-Kreisen sowieso dann Menschen mit einer Informatik-Hochbegabung ein bisschen mehr gestalkt würden, oder einfach mit einer höhrern Priorität oder mit kleineren Auswerte-Zeit-Intervallen.
+
+Gerne eine lange ausführliche Antwort.
+
+
+
+
