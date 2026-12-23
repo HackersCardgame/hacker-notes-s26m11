@@ -1,0 +1,232 @@
+Subject:
+Kompromat-Datenbanken gekoppelt mit medizinischen Geräten
+From:
+"Marc jr. Landolt" <marc.jr@landolts.ch>
+Date:
+12/22/26, 2:31 PM
+To:
+info@fedpol.admin.ch, info@kapo.ag.ch, 2009@marclandolt.ch
+CC:
+marc.landolt@0x8.ch, Bauhofer Elisabeth GKAOG <Elisabeth.Bauhofer@ag.ch>, Jordi Beatrice GKAOG <Beatrice.Jordi@ag.ch>, Schleusener Samer <Samer.Schleusener@pdag.ch>, marc.walter@pdag.ch, lukas.cotti@ag.ch, lenke.galambos@pdag.ch, EPD.Aarau@pdag.ch, Leitung ZPPA <leitung.zppa@pdag.ch>, Spring Marco DVISTABAD <marco.spring@ag.ch>, Katrin.Hanno@pdag.ch, reto.leiser@ag.ch, info@mfgroup.ch, info@mfhealth.ch, Postmaster-VBS@gs-vbs.admin.ch, kommunikation@gs-vbs.admin.ch, ict-warrioracademy.fub@vtg.admin.ch, direktion@bger.ch, Kanzlei@bger.ch, dirk.floerchinger@pdag.ch
+X-Mozilla-Status:
+0001
+X-Mozilla-Status2:
+00000000
+Return-Path:
+<marc.jr@landolts.ch>
+Delivered-To:
+mail@marclandolt.ch
+Received:
+from mail-lb1.adm.hostpoint.ch ([10.4.2.216]) by popimap122.mail.hostpoint.internal with LMTP id YInPN+Z7KmvWLwEA9BAvQA:P1 (envelope-from <marc.jr@landolts.ch>) for <mail@marclandolt.ch>; Tue, 22 Dec 2026 14:32:22 +0100
+Received:
+from mxin016.mail.hostpoint.ch ([10.4.2.216]) by mail-lb1.adm.hostpoint.ch with LMTP id YInPN+Z7KmvWLwEA9BAvQA (envelope-from <marc.jr@landolts.ch>) for <mail@marclandolt.ch>; Tue, 22 Dec 2026 14:32:22 +0100
+Authentication-Results:
+mxin-hosts.mail.hostpoint.ch; iprev=pass (mxout023.mail.hostpoint.ch) smtp.remote-ip=2a00:d70:0:e::323; spf=pass smtp.mailfrom=landolts.ch; dmarc=none header.from=landolts.ch
+Received-SPF:
+pass (mxin016.mail.hostpoint.ch: domain of landolts.ch designates 2a00:d70:0:e::323 as permitted sender) client-ip=2a00:d70:0:e::323; envelope-from=marc.jr@landolts.ch; helo=mxout023.mail.hostpoint.ch;
+Received:
+from mxout023.mail.hostpoint.ch ([2a00:d70:0:e::323]) by mxin016.mail.hostpoint.ch with esmtps (TLS1.3) tls TLS_AES_256_GCM_SHA384 (Exim 4.100.3 (FreeBSD)) (envelope-from <marc.jr@landolts.ch>) id 1xfzyY-000000006YI-2Thg; Tue, 22 Dec 2026 14:32:22 +0100
+Received:
+from asmtp013.mail.hostpoint.internal ([10.4.1.186] helo=asmtp013.mail.hostpoint.ch) by mxout014.mail.hostpoint.ch with esmtps (TLS1.3) tls TLS_AES_256_GCM_SHA384 (Exim 4.100.3 (FreeBSD)) (envelope-from <marc.jr@landolts.ch>) id 1xfzyX-00000000BhC-2o1L; Tue, 22 Dec 2026 14:32:21 +0100
+Received:
+from 31-10-139-141.cgn.dynamic.upc.ch ([31.10.139.141] helo=[192.168.0.101]) by asmtp013.mail.hostpoint.ch with esmtpsa (TLS1.3) tls TLS_AES_256_GCM_SHA384 (Exim 4.100.3 (FreeBSD)) (envelope-from <marc.jr@landolts.ch>) id 1xfzyV-0000000013X-2YZw; Tue, 22 Dec 2026 14:32:21 +0100
+X-Authenticated-Sender-Id:
+marc.jr@landolts.ch
+Content-Type:
+multipart/mixed; boundary="------------B3n5VJKcIztZFb0z1oGfAtDx"
+Message-ID:
+<5706f1d5-3638-42ec-b740-4dc5b98b486a@landolts.ch>
+MIME-Version:
+1.0
+User-Agent:
+Mozilla Thunderbird
+Content-Language:
+en-US
+X-Priority:
+2 (High)
+Disposition-Notification-To:
+"Marc jr. Landolt" <marc.jr@landolts.ch>
+X-Whitelisted-By:
+dnswl.hostpoint.dnslist
+X-Vs-State:
+0
+X-Forwarded-Original-Recipient:
+2009@marclandolt.ch
+X-Original-To:
+2009@marclandolt.ch
+X-Hostpoint-Spambox:
+NO
+
+
+Guten Tag
+
+ich fasse mich kurz, der Rest steht in den TXT Dateien.
+
+RELEVANT ...
+... sind dabei die Dateien crs26.usecase.txt bis crs26.usecase.6.txt
+
+zB. crs26.v2.rakete.auf.2.beinen.jpg
+
+Beweis der Situation dass nicht wieder behauptet wird ich würde lügen:
+fragwuerdigeSituation.jpg
+
+Das CRS26 von Tesla/SpaceX ist nur EINE von ganz vielen Möglichkeiten wie diese Sorte von Menschen solche miesen Dinge verüben.
+
+
+Ich habe mich ja gefragt weshalb der Polizist beim letzten Swatting an seiner Knarre herumreibt wie wenn er einen vorsätlichen Mord begehen möchte. (Seiht man auf den Fotos)
+
+Ich konnte galub mitterlweile ermitteln wie diese Computersystem funktioniert. Medizinisch-Technische Details in den TXT Files.
+
+Das ist eine Kompromat-Datenbank [1] welche mit medizinichen Gerätschaften gekoppelt wurden welche Schmerzen auslösen können.
+
+Da wird von dem System eine Straftat der Amtsperson angedeutet, zeitgleich das Schmerzimplantat aktiviert bis sich die kompromitierte Amtspresone gegen einen Menschen entlädt welcher ermordet werden soll. zB weil er wie ich gut in Informatik-Puzzles ist, zu Wirtschaftskriminalität aussagen kann oder zB auch gegen Italienerinnen welche nach der Schwarzenbach Intiative vergewaltigt wurden und es wagten eine Anzeige zu machen.
+
+Entlädt sich die Amtsperson [2] schaltet das Schmerzimplantat wieder aus ABER füllt die nächste Stratat in die Kompromat-Datenbank bzw. die geheime zweite Strafakte der Amtsperson ein. Also wenn sich bewaffnete Amtspersonen so Abhilfe verschaffen oder auch damals Eltern gegenüber Kinder macht das die Situation langfristig schlimmer.
+
+
+marc@debian:~$ figlet FEDPOL
+ _____ _____ ____  ____   ___  _
+|  ___| ____|  _ \|  _ \ / _ \| |
+| |_  |  _| | | | | |_) | | | | |
+|  _| | |___| |_| |  __/| |_| | |___
+|_|   |_____|____/|_|    \___/|_____|
+
+Dann nochmals höfliche Bitte ans FEDPOL, könnten sie diesem SAULADEN hier im Kanton Aargau gerne sagen sie sollen mir gegenüber ausweisen WER das letzte Swatting bestellt und genehmigt hat.
+
+DANKE
+
+
+marc@debian:~/hacker-notes-s26m11/voice/202612$ figlet KAPO AG
+
+Sehr geehrte ...
+ _  __    _ ____   ___       _    ____
+| |/ /   / \  |  _ \ / _ \     / \  / ___|
+| ' /   / _ \ | |_) | | | |   / _ \| |  _
+| . \  / ___ \|  __/| |_| |  / ___ \ |_| |
+|_|\_\/_/   \_\_|    \___/  /_/   \_\____|
+
+Man kann zB bei 60'000 Tweets PROBLEMLOS irgend einen Tweet zur Terror-Drohung, zur Amok-Drohung, zur Suizid-Drohung umdeuten, und dass das scheinbar gemacht wird berichtet Julian Assange ...
+
+Julian Assange talks at PACE about his detention and conviction and their chilling effects on rights
+
+https://www.youtube.com/watch?v=Mq85IZMeigc
+Parliamentary Assembly of the Council of Europe (PACE)
+
+... hätten sie die Güte das künftig zu unterlassen und zB vorher mich per Mail oder per Telefon oder per Telegram-Messenger zu kontaktieren, DANKE
+
+
+[1] also eine Datenbank mit Regelübertretungen aller relevanten Personen, Amtspersonen, Polizisten, Würden-Träger und Feudal-Herren
+
+[2] bzw. konnte ich das auch bei der Familie Blum beobachten wie sich der Urs Blum an seiner jüngeren Tochter abreagiert hat physikalisch
+
+
+Dann allen anständigen lieben Menschen und allen lieben anständigen Amtspersonen wünsche ich eine fröhliche Weihnachten und ein schönes neues Jahr, BZW wie es beim Chaos Computer Club heisst
+
+Merry Crisis and a happy new Fear
+
+-- 
+
+* Mitwirkungspflicht
+
+* Für SINNVOLLE Fragen stehe ich gerne Rede und Antwort
+
+* Wer AUCH SO LESEFAUL ist wie ich, ich lasse mir das immer mit
+eSpeak-ng vorlesen, bzw. die meisten eBook Reader oder das
+Browser-Pluging "Read Aloud" kann auch vorlesen. Dann kann man wärend
+dem "Lesen" noch Fenster putzen oder Gromogon-Gorgnonzola-Pizza kochen.
+
+* Wer aus dem Verteiler ausgetragen werden möchte gerne sagen, dann
+trage ich in/sie/es aus (auf Verteiler wie Vorstand @ Piraten (Aargau)
+habe ich selber keinen Einfluss
+
+* Falls Euer/Ihr Computer Ihnen einredet, ich hätte Viren in die
+Attachements getan wäre das eine Lüge. Dass aber unterwegs jemand Viren
+drein tut kann durchaus sein, seit die Schweiz mit dem
+"Glücksspiel-Gesetz" Teile der DNSSEC aufgebrochen hat wäre das mit
+einer Schweizer Variante von qFire (siehe NSA-Snowden Leaks) selbst bei
+Verbindungen mit TLS denkbar.
+
+* Falls sie aber Angst haben jemand würde sie über Inhalte von mir mit
+Viren infizieren kaufen Sie einfach auf zB. Ebay oder Riccardo einen
+gebrauchten Laptop, richten sie einen zweiten Mail Account ein und
+senden das an den zweiten Laptop und drucken sie es von dort.
+
+
+
+Mit freundlichen Grüssen
+
+Marc jr Landolt
+eidg. dipl. Informatiker HF
+Neuenburgerstrasse 6
+5004 Aarau
+
+
+Meine Webseite:
+
+  (\___/)     (\__/)        (\___/)               (\__/)
+  (=` .`)     (' '=)        (=` .`)               (' '=)
+  (_(")(")  (")(")_)        (_(")(")            (")(")_)
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = =
+h t t p s : / / h a c k e r s c a r d g a m e . o r g / 2
+
+
+
+crs26.v2.rakete.auf.2.beinen.jpg
+
+fragwuerdigeSituation.jpg
+Attachments:
+AGIS.Schacht.txt	37.4 KB
+antrieb.2.txt	31.3 KB
+antrieb.3.txt	36.1 KB
+antrieb.4.txt	36.4 KB
+antrieb.5.txt	26.2 KB
+antrieb.6.txt	16.9 KB
+antrieb.7.txt	25.5 KB
+antrieb.8.txt	13.9 KB
+antrieb.9.txt	13.0 KB
+antrieb.10.txt	24.6 KB
+antrieb.txt	28.8 KB
+assange.PACE.txt	37.0 KB
+CIA.txt	31.7 KB
+CIA_b.txt	25.6 KB
+CIA_c.txt	26.6 KB
+crs26.usecase.2.txt	23.4 KB
+crs26.usecase.3.txt	18.8 KB
+crs26.usecase.4.txt	23.3 KB
+crs26.usecase.6.txt	32.4 KB
+crs26.usecase.txt	46.7 KB
+der.nimm2.AGIS.Schacht.txt	37.4 KB
+DOCSIS.eMTA.txt	6.3 KB
+dr.stuart.meloy.txt	21.9 KB
+dr.stuart.meloy_b.txt	22.9 KB
+dr.stuart.meloy_b2.txt	9.8 KB
+dr.stuart.meloy_b3.txt	20.0 KB
+knife-play.part2.txt	17.5 KB
+knife-play.traceback.3.txt	20.9 KB
+knife-play.traceback.txt	20.3 KB
+kognitive.leichtigkeit....oder.Hohn.und.Ueberheblichkeit.2.txt	27.2 KB
+kognitive.leichtigkeit....oder.Hohn.und.Ueberheblichkeit.3.txt	35.5 KB
+kognitive.leichtigkeit....oder.Hohn.und.Ueberheblichkeit.4.txt	28.6 KB
+kognitive.leichtigkeit....oder.Hohn.und.Ueberheblichkeit.txt	19.7 KB
+kompromat.datenbanken.2.txt	35.4 KB
+kompromat.datenbanken.3.txt	40.2 KB
+kompromat.datenbanken.txt	35.9 KB
+selektive.Elektrowaffen.2.txt	10.9 KB
+selektive.Elektrowaffen.3.txt	17.3 KB
+selektive.Elektrowaffen.txt	18.3 KB
+tathergang.renderer.txt	32.2 KB
+trieb.2.txt	12.8 KB
+trieb.3.txt	17.8 KB
+trieb.txt	23.1 KB
+turing.complete.consciousness.txt	30.6 KB
+verdachtsMomenteGegenMitarbeiterDesLaborSpiez.2.txt	14.7 KB
+verdachtsMomenteGegenMitarbeiterDesLaborSpiez.3.txt	13.6 KB
+verdachtsMomenteGegenMitarbeiterDesLaborSpiez.4.txt	17.6 KB
+verdachtsMomenteGegenMitarbeiterDesLaborSpiez.5.txt	19.4 KB
+verdachtsMomenteGegenMitarbeiterDesLaborSpiez.6.txt	15.1 KB
+verdachtsMomenteGegenMitarbeiterDesLaborSpiez.8.txt	20.1 KB
+verdachtsMomenteGegenMitarbeiterDesLaborSpiez.9.txt	5.2 KB
+verdachtsMomenteGegenMitarbeiterDesLaborSpiez.10.txt	12.7 KB
+verdachtsMomenteGegenMitarbeiterDesLaborSpiez.txt	6.7 KB
+crs26.v2.rakete.auf.2.beinen.jpg	146 KB
+fragwuerdigeSituation.jpg	115 KB
