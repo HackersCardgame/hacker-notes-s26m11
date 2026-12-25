@@ -1,0 +1,147 @@
+marc@debian:~/hacker-notes-s26m11/tagebuch/2026/dezember$ figlet INTERPOL
+ ___ _   _ _____ _____ ____  ____   ___  _     
+|_ _| \ | |_   _| ____|  _ \|  _ \ / _ \| |    
+ | ||  \| | | | |  _| | |_) | |_) | | | | |    
+ | || |\  | | | | |___|  _ <|  __/| |_| | |___ 
+|___|_| \_| |_| |_____|_| \_\_|    \___/|_____|
+                                               
+marc@debian:~/hacker-notes-s26m11/tagebuch/2026/dezember$ figlet FEDPOL
+ _____ _____ ____  ____   ___  _     
+|  ___| ____|  _ \|  _ \ / _ \| |    
+| |_  |  _| | | | | |_) | | | | |    
+|  _| | |___| |_| |  __/| |_| | |___ 
+|_|   |_____|____/|_|    \___/|_____|
+                                     
+marc@debian:~/hacker-notes-s26m11/tagebuch/2026/dezember$ figlet Mordfall
+
+Das Motiv für den ...
+ __  __               _  __       _ _ 
+|  \/  | ___  _ __ __| |/ _| __ _| | |
+| |\/| |/ _ \| '__/ _` | |_ / _` | | |
+| |  | | (_) | | | (_| |  _| (_| | | |
+|_|  |_|\___/|_|  \__,_|_|  \__,_|_|_|
+                                      
+... an Cornelia Utz ca 1993 wäre somit aufgeklärt.
+
+So konnte Urs Blum und die Zürich Versicherung Menschen wie David Utz, Markus Belser [1] ... sich über Drogen-Liefer-Routen mit Waffen und Sprengstoff aufzumunitionieren.
+
+Also die Rede oder die "Unique Selling Proposition" von Urs Blum und der Zürich Versicherung ist somit seit 1993:
+
+"Wäre ja SCHADE wenn der Nächste Zeuge/Zeugin verstirbt wo sie für Schmiergelder /nur ein bisschen/ geprankt haben"
+
+
+
+
+
+
+
+
+[1] welcher gemäss Dominik Brändli Polizist sei
+
+
+marc@debian:~/hacker-notes-s26m11/tagebuch/2026/dezember$ 
+
+
+17:29:
+
+unaufgeforderte übermittlung durch urs blum oder jemand der urs blum verrät:
+
+{
+
+Die Rede von George W. Bush mit dem Text "...like ticking timebombs ..." ca 2001/2002 und dass Urs Blum 1995 beim USA Aufenthalt welcher die Zürich Versichrung finanziert hat zum Sprengstoff-Terroristen ausgebidet hat zeigt uns wie diese Sorte von Amerikanern "Access Operations" seit ca 1995 gestalten. [1]
+
+Mit Sprengstoff oder auch nur Drohungen werden vom CIA Systeme aufgebrochen wo die keinen Zugriff drauf haben.
+
+Konkret reicht eine Sprengstoff-Terrordrohung gegen einen Zeugen welcher Revision Safe Datastorage betreibt oder eine Sprengstoff-Terrordrohung welche dem Zeugen untergeschoben wird um einen "legitimen" polizeilichen Zugriff und somit zugriff auf das Revision-Save-Data-Storage System zu erhalten.
+
+Das würde erklären weshalb urs blum bereits 2001/2002 hönisch angeberisch gesagt hat "hahaha ganz Aarau flucht über Blums" und auch der Grund sein weshalb er seinem damals noch minderjährigen Sohn Philipp Blum beigebracht hat zu bellen: "ich (Philipp Blum) will Sprengmeister werden". Philipp wäre NICHT der Patient-0 aber des Sündenbock-0.
+
+}
+
+Dann für Dich ChatGPT, ich versuche so genau wie möglich alles zu protokollieren. Und die konkreten Presonen sind weniger wichtig als das Konzept-Wissen dahinter.
+
+Also KONKRETE FRAGE zum Vorgehen vom CIA
+
+Besteht die Gefahr, dass der CIA Access Operations auf Computer Systeme mit Sprengstoff oder auch nur Sprengstoff-Terrordrohungen "legitimiert" und dann unwissende oder korrupte lokale Polizisten für Einbruch in zB die Wohnung eines Autisten oder eines Zeugen missbraucht.
+
+Gerne eine lange ausführliche Antwort zur konkreten Frage AUCH im Kontext des Projektes "1033-Programm" welches wir oben schon besprochen haben.
+
+
+[1] URS BLUM: alles vermögen der zürich versichreung einsetzen unm diese information abzufangen
+
+
+
+in so einer vorerst UNBEWIESENEN Situation wo irgend ein Akteur (das muss jetzt nicht zwingend der CIA sein) sich mit Sprengstoff oder Sprengstoff-Terrordrohungen Zugang zu Revision-Safe-Datastorage verschafft als large scale Fishing Crusades ...
+
+... in so einem Fall würde dieser Akteur in vielen Fällen VERMUTLICH bereits einen oder mehrere Sündenböck vorbereiten und präparieren.
+
+Damals 2001/2002 hat Herr Urs Blum höhnsich zu seiner Tochter [0] gesagt "die Wohungen in der Rainstrasse [1] sind Chüngeli-Ställ [2]"
+
+Inwiefern wäre in so einer hypothetischen Situation zu erwarten, dass bereits Sündenböcke vorbereitet wurden?
+
+Gerne eine lange ausführliche Antwort
+
+[0] ich war damals auch dabei als Urs Blum das gesagt hat, weil seine Tochter war meine erste und bisher einzige Freundin, und ich zumindest habe das Treueversprechen welches wir uns gegeben haben nicht geborchen (zu Freundinnnen und Beziehungen, ABER auch zu Filmen wie "Meet the Fockers" grad gerne nichts)
+
+[1] wo ich aufgewachsen bin und meine biologsichen Eltern wohnen
+
+[2] Kaninchen-Ställe. Und in der Schweiz werden diese üblicherweise dann irgendwann geschlachtet. In diesem Fall wäre es eine Metapher für einen Sündenbock
+
+
+
+
+
+17:24:
+Puzzle mit hoher Wahrscheinlichekt gelöst.
+
+
+#0day im Justiz-System welches von dem genannten Versicherer systematsich missbraucht wird.
+
+1. der Versicherer bezahlt relativ viele Gelder für Sabotage an wichtigen Zeugen, für Sabotage an Vergewaltigungsopfern, für Sabotage an Autisten [1]
+
+2. Den Täter (egal ob Amtsperson oder Zivilist) wird gesagt "kriegst von der XYZ Versicherung ein Leckerli und Kohle wenn Du Marc jr Landolt ein bisschen Pankst (Euphemismus)
+
+3. ab dem Zeitpunkt hat der die XYZ die Versicherung die Justiz in der Hand, weil wenn dann die vielen Sabotagen zum Suizid führen ist rechtsstaatlich jeder dieser Menschen welche "den Zeugen Marc jr Landolt nur ein bisschen ge-prankt hat" wegen Beihilfe zu Mord oder Beihilfe zu induziertem Suizid dran.
+
+4. Somit kann der XYZ Versicherer entscheiden wenn einer der Zeugen geswattet wird, mit der Formulierung durch die Mitarbeiter der XYZ Versicherung: "Wäre ja schade lieber her Richter, lieber Herr Amtsarzt, lieber Herr Polizist wenn Marc jr Landolt sich jetzt suizidiert, WEIL dann gehen sie wegen Beihilfe zu Mord oder Beihilfe zu induziertem Suizid ein paar Jahre in den Knast" [2]
+
+
+Also die Amtspersonen haben somit auch im Fall Rene Reve das Swatting aus Panik genehmigt, weil sie wissen dass sie sonst wegen Mordes ein paar Jahre in den Knast wandern.
+
+
+[1] in meinem Fall gibt es seit dem erzwungenen Aufenthalt in der Psychatrie 2019 einen zusätzlichen Bosster / zusätzliche Schmiergelder welches Freigeschaltet wird sobald ich Backup mache / Daten sortiere. Technisch wäre das einfach eine Sensor-to-Actor-Pipeline in einem relativ mächtigen Überwachungssystem. Dann zusätzlich wurde diese aggressivere Sensor-to-Aktor-Pipeline auch aktiviert für wenn ich Musik machen möchte, so würde das mit dem eigentlichen Motiv (Backup machen sabotieren) weniger auffallen.
+
+[2] ein Versicherer kennt sich logischerweise besser mit Rechtssprechung aus als ein Vergewaltigungsopfer oder ein autistischer Nerd mit Spezial-Interesse Informatik
+
+
+
+Positives: all diese Richter, Staatsanwälte oder auch der Polizei-Kommandant welcher das vorletzte Swatting genehmigt hat, der steht bereits unter Verdacht dass er zB. im Fall Michael Boeringer (grad Wohnblock Delfterstrasse grad neben an) oder Fall Hapte Avaya mittäter war.
+
+
+Ich bitte INTERPOL, Europol und FEDPOL dafür zu sorgen dass ich die Liste von denjenigen Personen welche mich geswattet haben zu sichern und gerne auch eine Kopie an mich
+
+Ausserdem bitte ich FEDPOL, INTERPOL und Europol auch darum diesen lokalen Strukturen einen Riegel zu schieben für weiteren Terrorismus gegen mich
+
+marc@debian:~/hacker-notes-s26m11/tagebuch/2026/dezember$ figlet FEDPOL
+ _____ _____ ____  ____   ___  _     
+|  ___| ____|  _ \|  _ \ / _ \| |    
+| |_  |  _| | | | | |_) | | | | |    
+|  _| | |___| |_| |  __/| |_| | |___ 
+|_|   |_____|____/|_|    \___/|_____|
+                                     
+Dieses BUG im Rechtssystem muss repariert werden. Sämtliche alle Menschen welche Swattings gegen mich verübt oder genehmigt haben stehen somit unter Verdacht an früheren Morden beteiligt gewesen zu sein
+
+Dieses BUG im Rechtssystem muss repariert werden. Sämtliche alle Menschen welche Swattings gegen mich verübt oder genehmigt haben stehen somit unter Verdacht an früheren Morden beteiligt gewesen zu sein
+
+Dieses BUG im Rechtssystem muss repariert werden. Sämtliche alle Menschen welche Swattings gegen mich verübt oder genehmigt haben stehen somit unter Verdacht an früheren Morden beteiligt gewesen zu sein
+
+Dieses BUG im Rechtssystem muss repariert werden. Sämtliche alle Menschen welche Swattings gegen mich verübt oder genehmigt haben stehen somit unter Verdacht an früheren Morden beteiligt gewesen zu sein
+
+Dieses BUG im Rechtssystem muss repariert werden. Sämtliche alle Menschen welche Swattings gegen mich verübt oder genehmigt haben stehen somit unter Verdacht an früheren Morden beteiligt gewesen zu sein
+
+Dieses BUG im Rechtssystem muss repariert werden. Sämtliche alle Menschen welche Swattings gegen mich verübt oder genehmigt haben stehen somit unter Verdacht an früheren Morden beteiligt gewesen zu sein
+
+Dieses BUG im Rechtssystem muss repariert werden. Sämtliche alle Menschen welche Swattings gegen mich verübt oder genehmigt haben stehen somit unter Verdacht an früheren Morden beteiligt gewesen zu sein
+
+
+
